@@ -21,5 +21,5 @@ e2ee_chat-main/
 └── utils/
     ├── helpers.py            # General helper functions
     └── security.py           # Cryptographic primitives and key/cipher utilities
-```text
+```
 Introduction to Cyber Security (20940) MMN-16
